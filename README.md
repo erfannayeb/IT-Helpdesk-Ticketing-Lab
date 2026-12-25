@@ -1,5 +1,9 @@
 # IT Helpdesk Ticketing Lab
 
+![Jira](https://img.shields.io/badge/Jira-Service%20Management-0052CC?style=flat-square&logo=jira&logoColor=white) ![ITIL](https://img.shields.io/badge/ITIL-workflows-2E7D32?style=flat-square) ![SLA](https://img.shields.io/badge/SLA-tracking-F57C00?style=flat-square) ![Tickets](https://img.shields.io/badge/Tickets-10%20documented-455A64?style=flat-square)
+
+**Portfolio:** [Windows Server & AD Lab](https://github.com/erfannayeb/Enterprise-Windows-Server-Active-Directory-Lab) · [Microsoft 365 Admin Lab](https://github.com/erfannayeb/Microsoft-365-Admin-Lab) · **IT Helpdesk Ticketing Lab** · [SIEM Homelab (Wazuh)](https://github.com/erfannayeb/Homelab-SIEM-Wazuh)
+
 A simulated IT helpdesk environment built in **Jira Service Management** to practice real-world IT support workflows. This project covers the full ticket lifecycle, from submission through investigation, resolution, and documentation, across incidents, service requests, and support tasks.
 
 ---
@@ -108,3 +112,15 @@ See individual ticket files for full details.
 ## Tools & Technologies Referenced
 
 `Jira Service Management` `Active Directory` `Windows Event Viewer` `Group Policy (GPO)` `Remote Desktop (RDP)` `Microsoft 365` `Windows Credential Manager` `Microsoft Defender` `CMD / PowerShell` `DNS / DHCP` `VPN` `Microsoft 365 Admin Center` `Exchange Online` `Azure AD` `Microsoft Authenticator`
+
+---
+
+## More from my portfolio
+
+| Project | Focus |
+|---|---|
+| [Windows Server & AD Lab](https://github.com/erfannayeb/Enterprise-Windows-Server-Active-Directory-Lab) | pfSense, Windows Server 2022, Active Directory, GPO, VLANs, OpenVPN |
+| [Microsoft 365 Admin Lab](https://github.com/erfannayeb/Microsoft-365-Admin-Lab) | Users and licences, Exchange Online, Entra ID MFA, Teams, SharePoint |
+| [SIEM Homelab (Wazuh)](https://github.com/erfannayeb/Homelab-SIEM-Wazuh) | Wazuh SIEM, attack simulation, detection, MITRE ATT&CK |
+
+**Erfan Nayeb Aghaei** · Bochum, Germany · [LinkedIn](https://www.linkedin.com/in/erfan-nayeb-aghaei/) · [GitHub](https://github.com/erfannayeb)
